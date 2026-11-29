@@ -2,7 +2,7 @@
 
 I, unsurprisingly so, love video games, and they’re actually what sparked my fascination with computer science and programming. Something about being able to take basic building blocks of logic and use them construct vast stories and experiences has enamored me for more than a decade now. I started with making games for my friends, relishing in their approval of my work, and later progressed to working on teams developing games played by millions across the globe.
 
-Inspired by this passion, I pursued a degree in Computer Science at the University of Illinois at Chicago. This environment gave me an output for the technical skills I spent years developing alone, allowing me to harness them for new projects like designing and training computer vision pipelines and advanced drone control systems for the UIC Engineering Design Team or hacking websites and applications at CTF competitions with UIC's WiCyS.
+Inspired by this passion, I pursued a degree in Computer Science at the University of Illinois at Chicago. This environment gave me an output for the technical skills I spent years developing alone, allowing me to harness them for new projects like designing and training computer vision pipelines and advanced drone control systems for the UIC Engineering Design Team or hacking websites and servers at CTF competitions with UIC's WiCyS.
 
 Nowadays, I spend a lot of my time working on programming side-projects, developing video games, watching mathematics and technology content, and exploring theoretical or philosophical ideas in art and through conversation. Working with teams of talented people is important to me, so I am always willing to tackle difficult problems with trustworthy and knowledgeable support.
 
