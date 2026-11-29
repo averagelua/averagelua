@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi 👋 I'm Ali
 
-<!--
-**averagelua/averagelua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I, unsurprisingly so, love video games, and they’re actually what sparked my fascination with computer science and programming. Something about being able to take basic building blocks of logic and use them construct vast stories and experiences has enamored me for more than a decade now. I started with making games for my friends, relishing in their approval of my work, and later progressed to working on teams developing games played by millions across the globe.
 
-Here are some ideas to get you started:
+Inspired by this passion, I pursued a degree in Computer Science at the University of Illinois at Chicago. This environment gave me an output for the technical skills I spent years developing alone, allowing me to harness them for new projects like designing and training computer vision pipelines and advanced drone control systems for the UIC Engineering Design Team or hacking websites and applications at CTF competitions with UIC's WiCyS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Nowadays, I spend a lot of my time working on programming side-projects, developing video games, watching mathematics and technology content, and exploring theoretical or philosophical ideas in art and through conversation. Working with teams of talented people is important to me, so I am always willing to tackle difficult problems with trustworthy and knowledgeable support.
+
+## My Proficiencies ⭐
+
+#### Languages: <br>
+![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+#### Tools: <br>
+![Roblox Studio](https://img.shields.io/badge/roblox%20studio-%2300A2FF.svg?style=for-the-badge&logo=robloxstudio&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Drawio](https://img.shields.io/badge/drawio-%23F08705.svg?style=for-the-badge&logo=diagrams.net&logoColor=white)
+
+##### Notable coursework:
+* Mathematical Foundations of Computing
+* Data Structures and Algorithms
+* Languages and Automata
+* Software Design Patterns
